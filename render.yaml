@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: aegis-relay
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
